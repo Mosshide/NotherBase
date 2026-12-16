@@ -144,7 +144,8 @@ section.panda .raised {
     gap: 10px;
     width: 100%;
     max-width: var(--max-main-width);
-    background: var(--second-color);
+    background: rgba(255, 255, 255, 0.623);
+    backdrop-filter: blur(5px);
     padding: 20px;
     border-radius: var(--border-radius);
     box-shadow: var(--shadow);
